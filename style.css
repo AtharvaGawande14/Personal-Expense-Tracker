@@ -1,0 +1,200 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    margin: 0;
+}
+
+.container {
+    max-width: 480px;
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    padding: 2rem;
+    width: 100%;
+}
+
+.title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+}
+
+.balance {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #4b5563;
+}
+
+.amount {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-top: 0.25rem;
+    color: #1f2937;
+}
+
+.inc-exp {
+    display: flex;
+    background-color: #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+}
+
+.inc, .exp {
+    flex: 1;
+    text-align: center;
+}
+
+.inc {
+    border-right: 2px solid #d1d5db;
+}
+
+.label {
+    color: #6b7280;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+}
+
+.money {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 0.25rem;
+}
+
+.plus {
+    color: #16a34a;
+}
+
+.minus {
+    color: #dc2626;
+}
+
+.list {
+    margin-bottom: 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+/* Updated to use CSS Grid for perfect alignment */
+.list li {
+    position: relative;
+    background-color: #fff;
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 1rem;
+    align-items: center;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+.list li.plus {
+    border-right: 5px solid #2ecc71;
+}
+
+.list li.minus {
+    border-right: 5px solid #c0392b;
+}
+
+.list li span {
+    word-break: break-all;
+}
+
+.list li .amount-text {
+    font-weight: 600;
+    justify-self: end;
+}
+
+.list li .delete-btn {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ef4444;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    transition: color 0.3s ease;
+    justify-self: end;
+}
+
+.list li .delete-btn:hover {
+    color: #b91c1c;
+}
+
+.form {
+    margin-bottom: 1rem;
+}
+
+.form .control {
+    margin-bottom: 1rem;
+}
+
+.form-label {
+    display: block;
+    color: #4b5563;
+    margin-bottom: 0.25rem;
+}
+
+.hint {
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+input[type="text"]:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+.btn {
+    width: 100%;
+    background-color: #2563eb;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.75rem 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1e40af;
+}
+
+/* Hide the number input arrows for Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Hide the number input arrows for Chrome, Safari, Edge */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
